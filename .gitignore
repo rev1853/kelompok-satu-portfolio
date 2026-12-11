@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.astro/
+
+# Foto asli disimpan lokal. Situs memakai versi WebP di public/images/.
+/Revan.jpeg
+/rifky.jpg
+/rufi.jpg
+/silvana.jpg
