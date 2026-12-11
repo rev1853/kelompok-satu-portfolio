@@ -68,6 +68,7 @@ import { projects, team } from '../content';
                   <h3>{project.name}</h3><p>{project.description}</p>
                   <div class="project-actions">
                     <a class="visit" href={project.url} aria-label={'Buka proyek ' + project.name}>Buka proyek <span aria-hidden="true">↗</span></a>
+                    <a class="view" href={project.proposalUrl} aria-label={'Baca proposal ' + project.name}>Baca proposal</a>
                     <button class="view" data-open={'gallery-' + index} aria-haspopup="dialog" aria-label={'Lihat galeri ' + project.name}>Lihat galeri</button>
                   </div>
                 </div>
